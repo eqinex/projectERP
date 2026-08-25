@@ -1,0 +1,5 @@
+#!/bin/bash
+## Description: Запустить consumer уведомлений (RabbitMQ)
+## Usage: rabbit-consumer
+## Example: "ddev rabbit-consumer"
+php /var/www/html/bin/console rabbitmq:consumer notification_create -w

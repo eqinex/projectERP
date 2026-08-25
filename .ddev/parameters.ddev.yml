@@ -1,0 +1,35 @@
+# Параметры для локального окружения DDEV.
+# Копируется в app/config/parameters.yml при первом `ddev start`, если файла ещё нет.
+parameters:
+    database_driver: pdo_mysql
+    database_host: db
+    database_port: 3306
+    database_name: db
+    database_user: db
+    database_password: db
+
+    # Mailpit внутри web-контейнера: письма видны в `ddev launch -m`
+    mailer_transport: smtp
+    mailer_host: localhost
+    mailer_port: 1025
+    mailer_user: ~
+    mailer_password: ~
+
+    secret: ThisTokenIsNotSoSecretChangeIt
+
+    rabbit_mq_host: rabbitmq
+    rabbit_mq_port: 5672
+    rabbit_mq_user: guest
+    rabbit_mq_pswd: guest
+
+    user_images_dir: '/web/user_images'
+    user_images_root_dir: '%kernel.root_dir%/../web/user_images'
+
+    project_files_root_dir: '%kernel.root_dir%/../var/project_files'
+    purchase_files_root_dir: '%kernel.root_dir%/../var/purchase_files'
+    document_files_root_dir: '%kernel.root_dir%/../var/document_files'
+    technical_map_files_root_dir: '%kernel.root_dir%/../var/technical_map_files'
+    engineering_document_files_root_dir: '%kernel.root_dir%/../var/engineering_document_files'
+    programming_document_files_root_dir: '%kernel.root_dir%/../var/programming_document_files'
+
+    supply_area_api_url: 'http://127.0.0.1:8001'

@@ -1,0 +1,26 @@
+name: olymp
+type: php
+docroot: web
+php_version: "7.2"
+webserver_type: nginx-fpm
+router_http_port: "80"
+router_https_port: "443"
+xdebug_enabled: false
+
+# Packagist больше не поддерживает Composer 1, поэтому используется Composer 2.2 LTS.
+composer_version: "2.2"
+
+database:
+  type: mysql
+  version: "5.7"
+
+# фиксированный порт MySQL на хосте — чтобы подключение в PHPStorm не слетало после рестарта
+host_db_port: "33231"
+
+web_environment:
+  - SYMFONY_ENV=dev
+  - SYMFONY_DEBUG=1
+
+hooks:
+  post-start:
+    - exec: bash /var/www/html/.ddev/scripts/setup.sh

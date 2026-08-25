@@ -1,0 +1,5 @@
+#!/bin/bash
+## Description: Запустить bin/console Symfony
+## Usage: console [flags] [args]
+## Example: "ddev console cache:clear", "ddev console doctrine:migrations:status"
+php /var/www/html/bin/console "$@"
